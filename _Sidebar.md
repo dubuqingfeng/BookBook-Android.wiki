@@ -1,6 +1,6 @@
 Installation
  * [[Quick Download|Quick-Download-Book]]
-  * [[Android|Download-Android]]
+  * [[Android|Download-Android-Version]]
   * [[iOS|Download-iOS]]
  * [[Configuration|Configuring-the-Book]]
   * [[Items|Explanation-of-Items]]
