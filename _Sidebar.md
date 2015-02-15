@@ -1,24 +1,19 @@
 Installation
- * [[Quick Setup|Quick-Setup-an-openHAB-Server]]
-  * [[Linux / OS X|Linux---OS-X]]
-  * [[Windows|Windows]]
- * [[Configuration|Configuring-the-openHAB-runtime]]
+ * [[Quick Download|Quick-Download-Book]]
+  * [[Android|Download-Android]]
+  * [[iOS|Download-iOS]]
+ * [[Configuration|Configuring-the-Book]]
   * [[Items|Explanation-of-Items]]
-  * [[Sitemaps|Explanation-of-Sitemaps]]
 
 Community
- * [[Support|Support-options-for-openHAB]]
+ * [[Support|Support-Book]]
 
 [[Features|Feature-Overview]]
  * User Interfaces
-  * [[Classic UI|Web-AppUI]]
- * [[Automation|Automation]]
-  * [[Scripts]]
- * [[Bindings]]
-  * [[AlarmDecoder Binding|AlarmDecoder-binding]]
-
+  * [[Material Design|Material-Design-Book]]
+ 
 Samples
- * [[Item definitions|Samples-Item-Definitions]]
+ * [[Book Book|Book-Book]]
 
 Release Notes
- * [[Version 1.6|Release-Notes-1.6]]
+ * [[Android Version 1.0 Developed|Release-Notes-1.0]]
