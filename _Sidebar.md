@@ -17,3 +17,11 @@ Release Notes
 
 Community
  * [[Support|Support-Book]]
+
+[[Design|UI-Design]]
+ * [[MainActivity|Design-MainActivity]]
+  * [[ViewPager|Design-ViewPager]]
+  * [[DrawLayout|Design-Drawlayout]]
+ * [[AddBookActivity|Design-AddBookActivity]]
+ * [[CollectionActivity|Design-CollectionActivity]]
+ * [[TagsActivity|Design-TagsActivity]]
